@@ -62,6 +62,30 @@ O parâmetro opcional `-PastaRelatorio` permite definir outro diretório para os
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Suporte_de_TI_2.2.4.ps1 -Automatico -PastaRelatorio "C:\TI\Relatorios"
 ```
 
+## Solução de problemas
+
+### O inicializador VBS não abre
+
+Se o Windows bloquear a abertura do arquivo `Suporte_de_TI_2.2.4.vbs`, tente desbloqueá-lo pelo PowerShell antes de executar. Abra o PowerShell na pasta do projeto e rode:
+
+```powershell
+$arquivo = Join-Path (Get-Location) "Suporte_de_TI_2.2.4.vbs"
+Unblock-File -LiteralPath $arquivo
+Start-Process -FilePath $arquivo
+```
+
+Esse procedimento remove a marca de bloqueio de arquivo baixado da Internet (Mark of the Web) e inicia o VBS. Não desativa o Smart App Control nem reduz globalmente a segurança do Windows.
+
+### Erro: caminho não encontrado
+
+Mensagem apresentada:
+
+```
+Não é possível localizar o caminho 'C:\\windows\\system32\\CAMINHO\\Suporte_de_TI_2.2.4.ps1' porque ele não existe.
+```
+
+Isso acontece quando o texto de exemplo `CAMINHO` é executado literalmente, em vez de ser substituído pelo caminho real da pasta. Para evitar esse erro, abra o PowerShell diretamente na pasta onde estão os arquivos do projeto e use os comandos desta documentação, ou informe o caminho completo e correto do arquivo.
+
 ## Cuidados operacionais
 
 Este utilitário executa tarefas administrativas e algumas opções podem alterar configurações do sistema, registro do Windows, rede, inicialização, perfis ou arquivos temporários.
