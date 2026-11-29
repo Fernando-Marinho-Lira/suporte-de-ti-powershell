@@ -26,7 +26,6 @@ O projeto reúne rotinas para diagnóstico de hardware e software, análise de e
 
 - `Suporte_de_TI_2.2.4.ps1` — script principal.
 - `Suporte_de_TI_2.2.4.vbs` — inicializador via Windows Script Host, com solicitação de elevação.
-- `INICIAR_EMPRESA.bat` — inicializador alternativo via Prompt de Comando.
 
 Os relatórios, logs e backups de registro são gerados localmente durante a execução e não fazem parte do repositório.
 
@@ -40,8 +39,8 @@ Os relatórios, logs e backups de registro são gerados localmente durante a exe
 ## Como executar
 
 1. Baixe ou clone este repositório.
-2. Mantenha os três arquivos de execução na mesma pasta.
-3. Execute `Suporte_de_TI_2.2.4.vbs` ou `INICIAR_EMPRESA.bat`.
+2. Mantenha os dois arquivos de execução na mesma pasta.
+3. Execute `Suporte_de_TI_2.2.4.vbs`.
 4. Autorize a elevação pelo Controle de Conta de Usuário quando solicitada.
 5. Escolha a operação desejada no menu.
 
