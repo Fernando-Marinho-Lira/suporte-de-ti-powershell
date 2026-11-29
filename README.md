@@ -2,6 +2,8 @@
 
 Ferramenta de suporte técnico para diagnóstico, manutenção e administração de estações Windows.
 
+![Tela do Suporte de TI 2.2.4](tela-suporte-ti.png)
+
 **Versão:** 2.2.4  
 **Linguagem:** Windows PowerShell 5.1  
 **Interface:** menu interativo em console  
