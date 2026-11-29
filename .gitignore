@@ -1,0 +1,12 @@
+# Dados gerados localmente pelo utilitário
+logs/
+relatorios/
+backup_suporte_ti_v22/
+*.log
+*.tmp
+
+# Arquivos temporários do Windows/editor
+Thumbs.db
+Desktop.ini
+*.bak
+*.swp
